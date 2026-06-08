@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.python_packages/
+bin/
+obj/
+local.settings.json
+.env
+*.zip

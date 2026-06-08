@@ -1,0 +1,27 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AzureWebJobsFeatureFlags": "EnableWorkerIndexing",
+
+    "AZ_FUNCTION_BASE_URL": "https://func-bedrock-a365-15031.azurewebsites.net/api",
+    "AZ_FUNCTION_KEY": "REPLACE_WITH_HOST_KEY",
+
+    "A365_TENANT_ID": "badf1f56-284d-4dc5-ac59-0dd53900e743",
+
+    "S3_BUCKET": "your-bedrock-agent-traces-bucket",
+    "S3_PREFIXES": "agent_id=",
+
+    "AGENT_ID_MAP_JSON": "{\"support-bot\":\"a2ea8f0d-588d-41f1-889e-3c0042f73ddb\"}",
+    "DEFAULT_A365_AGENT_ID": "",
+
+    "AWS_ACCESS_KEY_ID": "REPLACE",
+    "AWS_SECRET_ACCESS_KEY": "REPLACE",
+    "AWS_REGION": "us-east-1",
+
+    "CHECKPOINT_TABLE_NAME": "S3PollerProcessed",
+    "MAX_OBJECTS_PER_RUN": "500",
+    "POLL_CRON": "0 */5 * * * *"
+  }
+}
